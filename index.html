@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Vita CK - сучасна компанія з виробництва скла в Україні. Пропонуємо вікна, безпечне скло, скляні кабіни та фасади. Якість, довіра, професіоналізм."/>
+  <meta name="keywords" content="скло Україна, вікна, безпечне скло, скляні кабіни, склофасади, якісне скло, будівництво, Vita CK"/>
+  <meta name="author" content="Vita CK"/>
+  <meta name="robots" content="index, follow"/>
+  <meta property="og:title" content="Vita CK – Компанія зі скла України"/>
+  <meta property="og:description" content="Су��асні рішення зі скла для будинків, офісів та промислових будівель. Якість, довіра, професіоналізм."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:image" content="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=1600&auto=format&fit=crop"/>
+  
+  <title>Vita CK – Скло, Якість, Довіра | Компанія зі скла України</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Arial', 'Segoe UI', sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      height:100vh;
+      color:white;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:25px 10%;
+      background:rgba(0,0,0,0.25);
+      backdrop-filter:blur(5px);
+      position:fixed;
+      width:100%;
+      z-index:1000;
+      top:0;
+    }
+
+    .logo{
+      font-size:32px;
+      font-weight:bold;
+      color:#ffd400;
+    }
+
+    .logo span{
+      color:#1b66d1;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#ffd400;
+    }
+
+    .hero{
+      height:100%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      flex-direction:column;
+      padding:20px;
+      margin-top:60px;
+    }
+
+    .hero h1{
+      font-size:70px;
+      margin-bottom:20px;
+      font-weight:bold;
+    }
+
+    .hero p{
+      font-size:24px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      padding:15px 35px;
+      background:#ffd400;
+      color:black;
+      text-decoration:none;
+      font-weight:bold;
+      border-radius:40px;
+      transition:0.3s;
+      display:inline-block;
+      border:2px solid #ffd400;
+    }
+
+    .btn:hover{
+      background:#1b66d1;
+      color:white;
+      border-color:#1b66d1;
+    }
+
+    section{
+      padding:90px 10%;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:50px;
+      font-size:42px;
+      color:#1b66d1;
+      font-weight:bold;
+    }
+
+    .about{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:50px;
+      align-items:center;
+    }
+
+    .about h3{
+      font-size:30px;
+      margin-bottom:20px;
+      color:#1b66d1;
+    }
+
+    .about p{
+      margin-bottom:15px;
+      font-size:16px;
+      line-height:1.8;
+    }
+
+    .about img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:white;
+      padding:35px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#1b66d1;
+      font-size:20px;
+    }
+
+    .card p{
+      color:#555;
+      font-size:15px;
+      line-height:1.7;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:20px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      border-radius:15px;
+      transition:0.3s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .contact{
+      background:#1b66d1;
+      color:white;
+      border-radius:25px;
+      text-align:center;
+      padding:60px;
+    }
+
+    .contact h2{
+      font-size:40px;
+      margin-bottom:20px;
+      font-weight:bold;
+    }
+
+    .contact p{
+      font-size:18px;
+      margin-bottom:10px;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:25px;
+      font-size:14px;
+    }
+
+    @media(max-width:900px){
+
+      .hero h1{
+        font-size:45px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+      .about{
+        grid-template-columns:1fr;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+        padding:15px 5%;
+      }
+
+      nav ul{
+        gap:15px;
+        flex-direction:column;
+      }
+
+      section{
+        padding:60px 5%;
+      }
+
+      .title{
+        font-size:32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+
+    <nav>
+      <div class="logo">Vita <span>CK</span></div>
+
+      <ul>
+        <li><a href="#about">Про нас</a></li>
+        <li><a href="#services">Продукти</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#contact">Контакти</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <h1>Vita CK</h1>
+      <p>Скло • Якість • Довіра</p>
+
+      <a href="#contact" class="btn">Зв'яжіться з нами</a>
+    </div>
+
+  </header>
+
+  <section id="about">
+
+    <h2 class="title">Про нас</h2>
+
+    <div class="about">
+
+      <div>
+        <h3>
+          Сучасні рішення зі скла з України
+        </h3>
+
+        <p>
+          Vita CK – це сучасна компанія зі скла, спеціалізована на виробництві 
+          високоякісних скляних виробів для будинків, офісів та промислових будівель.
+        </p>
+
+        <p>
+          Ми поєднуємо сучасний дизайн, міцні матеріали та точну обробку, 
+          щоб створити довготривалі та елегантні рішення для наших клієнтів.
+        </p>
+
+        <p>
+          З багаторічним досвідом, ми гордимося якістю нашої продукції 
+          та професіоналізмом нашої команди.
+        </p>
+      </div>
+
+      <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop" alt="Сучасні скляні конструкції">
+
+    </div>
+
+  </section>
+
+  <section id="services">
+
+    <h2 class="title">Наші продукти</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Вікна зі скла</h3>
+        <p>Високоякісне та енергозберігаюче скло для сучасних будівель. 
+           Забезпечує теплоізоляцію та звукоізоляцію.</p>
+      </div>
+
+      <div class="card">
+        <h3>Безпечне скло</h3>
+        <p>Міцні рішення для максимальної безпеки та стійкості. 
+           Закаленне скло для будинків та офісів.</p>
+      </div>
+
+      <div class="card">
+        <h3>Скляні кабіни</h3>
+        <p>Елегантні скляні душові кабіни з сучасним дизайном. 
+           Простота у монтажі та догляді.</p>
+      </div>
+
+      <div class="card">
+        <h3>Склофасади</h3>
+        <p>Професійні скляні фасади для офісних та комерційних будівель. 
+           Сучасний вигляд та функціональність.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="gallery">
+
+    <h2 class="title">Галерея</h2>
+
+    <div class="gallery">
+
+      <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=1200&auto=format&fit=crop" alt="Сучасні скляні вікна">
+
+      <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop" alt="Скляні конструкції в офісі">
+
+      <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop" alt="Скляна фасада будівлі">
+
+    </div>
+
+  </section>
+
+  <section id="contact">
+
+    <div class="contact">
+
+      <h2>Контакти</h2>
+
+      <p>📍 Україна</p>
+      <p>📞 +380 XX XXX XX XX</p>
+      <p>✉️ info@vitack.ua</p>
+
+      <p style="margin-top:20px; font-size:16px;">
+        Напишіть нам або зателефонуйте, щоб дізнатися більше про наші продукти!
+      </p>
+
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 Vita CK – Усі права захищені. Компанія зі скла в Україні.
+  </footer>
+
+</body>
+</html>
